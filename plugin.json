@@ -1,0 +1,9 @@
+{
+  "name": "genTech-shop",
+  "version": "0.1.0",
+  "description": "Gaming intelligence tools: deals, releases, POE2 builds, hub status",
+  "tools": ["gaming_deals", "release_calendar", "poe2_build_health", "gaming_hub_status"],
+  "transport": "stdio",
+  "command": "python3",
+  "args": ["-m", "mcp_run", "server:mcp"]
+}
