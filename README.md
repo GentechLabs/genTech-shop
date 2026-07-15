@@ -136,3 +136,24 @@ Live hub: [ProtoJay4789.github.io/gaming/](https://ProtoJay4789.github.io/gaming
 
 [![GenTech Labs](https://img.shields.io/badge/GenTech-Labs-8B0000)](https://github.com/ProtoJay4789)
 [![Agent Kit](https://img.shields.io/badge/Agent%20Kit-v0.3.0-blueviolet)](https://github.com/ProtoJay4789/genTech-agent-kit)
+
+---
+
+## UE5.8 MCP Integration
+
+UE5.8 ships with native MCP support — connect GenTech Shop as a live data source inside the Unreal Editor.
+
+**Run the server in SSE mode:**
+
+```bash
+pip install -r requirements.txt
+python server.py sse
+```
+
+Starts on `http://localhost:8000/sse` by default.
+
+**In UE5.8:**
+1. Enable **MCP Client** in Plugins → search "MCP"
+2. Restart editor, open **Window → MCP Client**
+3. Add connection: `http://localhost:8000/sse`
+4. Click Connect — all 4 tools become callable in Blueprints/Python
