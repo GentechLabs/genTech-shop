@@ -1,6 +1,6 @@
 # 🛒 GenTech Shop — Gaming Intelligence for AI Agents
 
-**Price comparisons, game releases, POE2 builds, and hub status — all available via MCP.**
+**Price comparisons, game releases, POE2 builds, and Gaming Hub sync status — all available via MCP.**
 
 [![MCP](https://img.shields.io/badge/MCP-v0.1-blue)](https://modelcontextprotocol.io)
 [![x402](https://img.shields.io/badge/x402-ready-brightgreen)](https://x402.org)
