@@ -5,6 +5,8 @@
 [![MCP](https://img.shields.io/badge/MCP-v0.1-blue)](https://modelcontextprotocol.io)
 [![x402](https://img.shields.io/badge/x402-ready-brightgreen)](https://x402.org)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+[![Glama Score](https://glama.ai/mcp/servers/ProtoJay4789/genTech-shop/badges/score.svg)](https://glama.ai/mcp/servers/ProtoJay4789/genTech-shop)
+[![Glama Card](https://glama.ai/mcp/servers/ProtoJay4789/genTech-shop/badges/card.svg)](https://glama.ai/mcp/servers/ProtoJay4789/genTech-shop)
 
 ---
 

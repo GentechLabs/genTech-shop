@@ -1,0 +1,19 @@
+{
+  "name": "genTech-shop",
+  "description": "Gaming intelligence MCP server — price comparisons, game releases, POE2 builds, and Gaming Hub sync. Price comparisons, game releases, POE2 builds, and Gaming Hub sync status for AI agents.",
+  "author": {
+    "name": "ProtoJay4789",
+    "url": "https://github.com/ProtoJay4789"
+  },
+  "repository": "ProtoJay4789/genTech-shop",
+  "categories": ["Games & Gamification", "Entertainment & Media"],
+  "related": [
+    "ProtoJay4789/genTech-agent-kit"
+  ],
+  "badges": {
+    "glama": {
+      "card": "https://glama.ai/mcp/servers/ProtoJay4789/genTech-shop/badges/card.svg",
+      "score": "https://glama.ai/mcp/servers/ProtoJay4789/genTech-shop/badges/score.svg"
+    }
+  }
+}
