@@ -37,7 +37,7 @@ Install the GenTech Agent Kit to use Shop tools via MCP:
 
 ```bash
 # Coming soon — pip install or direct clone
-git clone https://github.com/ProtoJay4789/genTech-agent-kit.git
+git clone https://github.com/GentechLabs/genTech-agent-kit.git
 cd genTech-agent-kit
 pip install -e .
 ```
@@ -113,7 +113,7 @@ gaming_hub_status()
 
 ## Status Dashboard
 
-Live hub: [ProtoJay4789.github.io/gaming/](https://ProtoJay4789.github.io/gaming/)
+Live hub: [gentechlabs.github.io/Gaming/](https://gentechlabs.github.io/Gaming/)
 
 | Metric | Value |
 |--------|-------|
@@ -136,8 +136,8 @@ Live hub: [ProtoJay4789.github.io/gaming/](https://ProtoJay4789.github.io/gaming
 
 ## Built by GenTech Labs
 
-[![GenTech Labs](https://img.shields.io/badge/GenTech-Labs-8B0000)](https://github.com/ProtoJay4789)
-[![Agent Kit](https://img.shields.io/badge/Agent%20Kit-v0.3.0-blueviolet)](https://github.com/ProtoJay4789/genTech-agent-kit)
+[![GenTech Labs](https://img.shields.io/badge/GenTech-Labs-8B0000)](https://github.com/GentechLabs)
+[![Agent Kit](https://img.shields.io/badge/Agent%20Kit-v0.3.0-blueviolet)](https://github.com/GentechLabs/genTech-agent-kit)
 
 ---
 

@@ -3,7 +3,7 @@ name: genTech-shop
 version: 0.1.0
 description: Gaming intelligence for AI agents — deals, releases, POE2 builds, hub status
 author: GenTech Labs
-repository: https://github.com/ProtoJay4789/genTech-shop
+repository: https://github.com/GentechLabs/genTech-shop
 tags:
   - gaming
   - steam
@@ -42,7 +42,7 @@ Sync status and available data on the gaming hub.
 ## Installation
 
 ```bash
-git clone https://github.com/ProtoJay4789/genTech-shop.git
+git clone https://github.com/GentechLabs/genTech-shop.git
 cd genTech-shop
 pip install -e .
 ```
@@ -54,5 +54,5 @@ pip install -e .
 
 ## Related
 
-- [GenTech Agent Kit](https://github.com/ProtoJay4789/genTech-agent-kit)
-- [GenTech Labs Portfolio](https://github.com/ProtoJay4789/ProtoJay4789.github.io)
+- [GenTech Agent Kit](https://github.com/GentechLabs/genTech-agent-kit)
+- [GenTech Labs Portfolio](https://github.com/GentechLabs/gentechlabs.github.io)

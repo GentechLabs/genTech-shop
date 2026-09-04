@@ -293,7 +293,7 @@ def gaming_hub_status() -> str:
         pass
 
     result = {
-        "hub_url": "https://ProtoJay4789.github.io/gaming/",
+        "hub_url": "https://gentechlabs.github.io/Gaming/",
         "data_sources": len(data_sources),
         "json_files": len(data_sources),
         "hub_pages": len(hub_files),
