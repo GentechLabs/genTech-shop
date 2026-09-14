@@ -5,5 +5,5 @@
   "tools": ["gaming_deals", "release_calendar", "poe2_build_health", "gaming_hub_status"],
   "transport": "stdio",
   "command": "python3",
-  "args": ["-m", "mcp_run", "server:mcp"]
+  "args": ["server.py"]
 }

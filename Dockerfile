@@ -16,4 +16,4 @@ COPY plugin.json .
 # Remote (SSE/HTTP) transport via override:
 #   docker run <img> --transport sse --port 8000 --host 0.0.0.0
 EXPOSE 8000
-ENTRYPOINT ["python", "-m", "fastmcp", "run", "server.py:mcp"]
+ENTRYPOINT ["fastmcp", "run", "server.py:mcp"]
